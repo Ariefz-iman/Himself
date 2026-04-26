@@ -1,0 +1,353 @@
+export default function PersonalBrandWebsite() {
+  const projects = [
+    {
+      title: "HARMONIS",
+      desc: "Health Crisis Risk Monitoring Information System untuk mendukung kesiapsiagaan krisis kesehatan di Dinas Kesehatan dan Puskesmas.",
+    },
+    {
+      title: "Digital Health & RMIK",
+      desc: "Pengembangan literasi, pembelajaran, dan praktik manajemen informasi kesehatan berbasis data dan teknologi.",
+    },
+    {
+      title: "Health Crisis & Disaster Informatics",
+      desc: "Riset dan inovasi sistem informasi untuk penguatan respons, kesiapsiagaan, dan pengambilan keputusan saat krisis.",
+    },
+  ];
+
+  const writings = [
+    "Mengapa Data Kesehatan Sering Ada, tetapi Belum Menjadi Informasi?",
+    "AI untuk Dosen dan PMIK: Peluang, Batasan, dan Etika",
+    "Puskesmas, Data, dan Transformasi Layanan Primer",
+  ];
+
+  const styles = {
+    page: {
+      margin: 0,
+      minHeight: "100vh",
+      background: "#f8fafc",
+      color: "#0f172a",
+      fontFamily: "Arial, Helvetica, sans-serif",
+    },
+    hero: {
+      color: "white",
+      background: "linear-gradient(135deg, #020617 0%, #0f172a 48%, #064e3b 100%)",
+      padding: "28px 24px 90px",
+    },
+    container: {
+      maxWidth: "1180px",
+      margin: "0 auto",
+    },
+    nav: {
+      display: "flex",
+      justifyContent: "space-between",
+      alignItems: "center",
+      marginBottom: "72px",
+      gap: "24px",
+    },
+    navLinks: {
+      display: "flex",
+      gap: "22px",
+      fontSize: "14px",
+      flexWrap: "wrap",
+    },
+    gridHero: {
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+      gap: "42px",
+      alignItems: "center",
+    },
+    badge: {
+      display: "inline-block",
+      border: "1px solid rgba(110, 231, 183, .35)",
+      background: "rgba(255,255,255,.1)",
+      color: "#d1fae5",
+      borderRadius: "999px",
+      padding: "10px 16px",
+      fontSize: "14px",
+      marginBottom: "20px",
+    },
+    h1: {
+      fontSize: "clamp(36px, 5vw, 68px)",
+      lineHeight: 1.05,
+      margin: 0,
+      letterSpacing: "-1.8px",
+    },
+    lead: {
+      fontSize: "18px",
+      lineHeight: 1.8,
+      color: "#cbd5e1",
+      maxWidth: "720px",
+      marginTop: "24px",
+    },
+    buttons: {
+      display: "flex",
+      gap: "12px",
+      flexWrap: "wrap",
+      marginTop: "32px",
+    },
+    primaryBtn: {
+      background: "#10b981",
+      color: "white",
+      padding: "15px 22px",
+      borderRadius: "18px",
+      textDecoration: "none",
+      fontWeight: 700,
+    },
+    secondaryBtn: {
+      background: "rgba(255,255,255,.1)",
+      color: "white",
+      padding: "15px 22px",
+      borderRadius: "18px",
+      textDecoration: "none",
+      fontWeight: 700,
+      border: "1px solid rgba(255,255,255,.25)",
+    },
+    brandCard: {
+      border: "1px solid rgba(255,255,255,.16)",
+      background: "rgba(255,255,255,.1)",
+      padding: "18px",
+      borderRadius: "34px",
+      boxShadow: "0 28px 60px rgba(0,0,0,.35)",
+    },
+    brandInner: {
+      background: "rgba(2,6,23,.72)",
+      borderRadius: "26px",
+      padding: "32px",
+    },
+    monogram: {
+      height: "230px",
+      display: "flex",
+      flexDirection: "column",
+      alignItems: "center",
+      justifyContent: "center",
+      textAlign: "center",
+      borderRadius: "22px",
+      background: "linear-gradient(135deg, #34d399, #22d3ee, #3b82f6)",
+      boxShadow: "0 18px 40px rgba(0,0,0,.25)",
+    },
+    section: {
+      padding: "82px 24px",
+    },
+    sectionWhite: {
+      padding: "82px 24px",
+      background: "white",
+    },
+    sectionSoft: {
+      padding: "82px 24px",
+      background: "#f1f5f9",
+    },
+    twoCol: {
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+      gap: "42px",
+      alignItems: "start",
+    },
+    eyebrow: {
+      color: "#059669",
+      fontWeight: 800,
+      margin: 0,
+    },
+    h2: {
+      fontSize: "clamp(30px, 4vw, 44px)",
+      lineHeight: 1.15,
+      margin: "12px 0 0",
+      letterSpacing: "-.8px",
+    },
+    bodyText: {
+      fontSize: "18px",
+      lineHeight: 1.8,
+      color: "#334155",
+      margin: 0,
+    },
+    cards: {
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
+      gap: "22px",
+      marginTop: "38px",
+    },
+    card: {
+      background: "white",
+      border: "1px solid #e2e8f0",
+      borderRadius: "28px",
+      padding: "28px",
+      boxShadow: "0 10px 28px rgba(15,23,42,.06)",
+    },
+    check: {
+      width: "48px",
+      height: "48px",
+      borderRadius: "16px",
+      background: "#d1fae5",
+      color: "#047857",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      fontSize: "22px",
+      fontWeight: 900,
+      marginBottom: "18px",
+    },
+    focusCard: {
+      background: "linear-gradient(135deg, #0f172a, #1e293b)",
+      color: "white",
+      borderRadius: "28px",
+      padding: "26px",
+      boxShadow: "0 14px 32px rgba(15,23,42,.16)",
+    },
+    cta: {
+      background: "linear-gradient(135deg, #059669, #0891b2)",
+      color: "white",
+      borderRadius: "34px",
+      padding: "42px",
+      boxShadow: "0 24px 56px rgba(15,118,110,.22)",
+    },
+    footer: {
+      background: "#020617",
+      color: "white",
+      padding: "42px 24px",
+    },
+    footerFlex: {
+      display: "flex",
+      justifyContent: "space-between",
+      gap: "24px",
+      alignItems: "center",
+      flexWrap: "wrap",
+    },
+    link: {
+      color: "inherit",
+      textDecoration: "none",
+    },
+  };
+
+  return (
+    <main style={styles.page}>
+      <section style={styles.hero}>
+        <div style={styles.container}>
+          <nav style={styles.nav}>
+            <div style={{ fontWeight: 800, letterSpacing: ".3px" }}>Arief Tarmansyah Iman</div>
+            <div style={styles.navLinks}>
+              <a href="#profil" style={styles.link}>Profil</a>
+              <a href="#riset" style={styles.link}>Riset</a>
+              <a href="#tulisan" style={styles.link}>Catatan</a>
+              <a href="#kontak" style={styles.link}>Kontak</a>
+            </div>
+          </nav>
+
+          <div style={styles.gridHero}>
+            <div>
+              <div style={styles.badge}>Lecturer · Researcher · Digital Health Innovator</div>
+              <h1 style={styles.h1}>Menghubungkan data, teknologi, dan kesehatan masyarakat untuk keputusan yang lebih tangguh.</h1>
+              <p style={styles.lead}>Saya berfokus pada Rekam Medis dan Informasi Kesehatan, sistem informasi kesehatan, krisis kesehatan, serta pemanfaatan data dan AI untuk pendidikan dan layanan kesehatan.</p>
+              <div style={styles.buttons}>
+                <a href="#riset" style={styles.primaryBtn}>Lihat Portofolio</a>
+                <a href="#kontak" style={styles.secondaryBtn}>Hubungi Saya</a>
+              </div>
+            </div>
+
+            <div style={styles.brandCard}>
+              <div style={styles.brandInner}>
+                <div style={styles.monogram}>
+                  <div style={{ fontSize: "86px", fontWeight: 900, lineHeight: 1 }}>A</div>
+                  <div style={{ marginTop: "8px", fontSize: "13px", letterSpacing: "5px", textTransform: "uppercase" }}>Academic Brand</div>
+                </div>
+                <div style={{ marginTop: "24px", color: "#cbd5e1", lineHeight: 1.9 }}>
+                  <div>Dosen RMIK</div>
+                  <div>Peneliti Health Information Management</div>
+                  <div>Speaker & Academic Facilitator</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="profil" style={styles.section}>
+        <div style={{ ...styles.container, ...styles.twoCol }}>
+          <div>
+            <p style={styles.eyebrow}>Profil Singkat</p>
+            <h2 style={styles.h2}>Brand akademik yang kuat, hangat, dan berdampak.</h2>
+          </div>
+          <div>
+            <p style={styles.bodyText}>Dr. Arief Tarmansyah Iman, M.KM adalah akademisi di bidang Rekam Medis dan Informasi Kesehatan yang memiliki perhatian pada transformasi digital kesehatan, pemanfaatan data, dan penguatan sistem informasi untuk kesiapsiagaan krisis kesehatan.</p>
+            <p style={{ ...styles.bodyText, marginTop: "18px" }}>Melalui riset, pengajaran, pengabdian, dan pengembangan sistem, fokus utama diarahkan pada bagaimana data kesehatan dapat diubah menjadi informasi yang berguna, mudah dipahami, dan mendukung keputusan yang lebih cepat serta tepat.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="riset" style={styles.sectionWhite}>
+        <div style={styles.container}>
+          <div style={{ maxWidth: "760px" }}>
+            <p style={styles.eyebrow}>Riset & Inovasi</p>
+            <h2 style={styles.h2}>Fokus yang membentuk reputasi.</h2>
+            <p style={{ ...styles.bodyText, marginTop: "18px" }}>Area kerja yang menegaskan posisi sebagai akademisi dan inovator di bidang informasi kesehatan digital.</p>
+          </div>
+
+          <div style={styles.cards}>
+            {projects.map((item) => (
+              <div key={item.title} style={styles.card}>
+                <div style={styles.check}>✓</div>
+                <h3 style={{ fontSize: "22px", margin: 0 }}>{item.title}</h3>
+                <p style={{ color: "#475569", lineHeight: 1.75, marginTop: "12px" }}>{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section style={styles.section}>
+        <div style={{ ...styles.container, ...styles.cards }}>
+          {[
+            ["RMIK", "Rekam Medis & Informasi Kesehatan"],
+            ["Digital Health", "Sistem informasi dan data kesehatan"],
+            ["Disaster Health", "Kesiapsiagaan dan krisis kesehatan"],
+            ["AI Literacy", "Pemanfaatan AI untuk akademik dan layanan"],
+          ].map(([title, desc]) => (
+            <div key={title} style={styles.focusCard}>
+              <h3 style={{ color: "#6ee7b7", fontSize: "22px", margin: 0 }}>{title}</h3>
+              <p style={{ color: "#cbd5e1", lineHeight: 1.7, marginBottom: 0 }}>{desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="tulisan" style={styles.sectionSoft}>
+        <div style={styles.container}>
+          <p style={styles.eyebrow}>Catatan Arief</p>
+          <h2 style={styles.h2}>Tulisan populer-akademik.</h2>
+
+          <div style={styles.cards}>
+            {writings.map((title) => (
+              <div key={title} style={styles.card}>
+                <h3 style={{ fontSize: "20px", lineHeight: 1.4, margin: 0 }}>{title}</h3>
+                <p style={{ color: "#475569", lineHeight: 1.75 }}>Refleksi singkat tentang data, teknologi, pendidikan, dan sistem kesehatan.</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section style={styles.section}>
+        <div style={styles.container}>
+          <div style={styles.cta}>
+            <p style={{ fontWeight: 800, color: "#d1fae5", margin: 0 }}>Speaking & Collaboration</p>
+            <h2 style={{ ...styles.h2, color: "white" }}>Terbuka untuk kolaborasi riset, webinar, workshop, dan pengembangan sistem.</h2>
+            <p style={{ maxWidth: "780px", lineHeight: 1.8, color: "#ecfeff", fontSize: "18px" }}>Topik utama: RMIK, transformasi digital kesehatan, AI untuk akademik, manajemen data kesehatan, dan sistem informasi krisis kesehatan.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer id="kontak" style={styles.footer}>
+        <div style={{ ...styles.container, ...styles.footerFlex }}>
+          <div>
+            <h2 style={{ margin: 0, fontSize: "26px" }}>Dr. Arief Tarmansyah Iman, M.KM</h2>
+            <p style={{ color: "#94a3b8", marginBottom: 0 }}>Lecturer · Researcher · Digital Health Innovator</p>
+          </div>
+          <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", color: "#cbd5e1" }}>
+            <a href="mailto:email@domain.ac.id" style={styles.link}>email@domain.ac.id</a>
+            <a href="#" style={styles.link}>Google Scholar</a>
+            <a href="#" style={styles.link}>LinkedIn</a>
+            <a href="#" style={styles.link}>ORCID</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+  );
+}
